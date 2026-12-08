@@ -41,7 +41,7 @@ Deliberately **messy** datasets to practise loading, cleaning and merging with p
 | Course | What you practise | Reference repository | All repositories |
 |:---:|---|---|:---:|
 | **03** | Setting up VS Code and running your first notebooks | [do_course03](https://github.com/emlyon-hids-python-2026/do_course03) | [Browse](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Acourse-03) |
-| **04** | Ingesting, merging and analysing patient data with pandas | [course datasets](https://github.com/emlyon-hids-python-2026/course_dataset) | [Browse](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Acourse-04) |
+| **04** | Ingesting, merging and analysing patient data with pandas | [do_course04](https://github.com/emlyon-hids-python-2026/do_course04) | [Browse](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Acourse-04) |
 | **05** | Structuring a project with uv, Git and VS Code | [do_course05](https://github.com/emlyon-hids-python-2026/do_course05) | [Browse](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Acourse-05) |
 | **06** | Case study: from notebook to web app | [do_course06](https://github.com/emlyon-hids-python-2026/do_course06) | [Browse](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Acourse-06) |
 
