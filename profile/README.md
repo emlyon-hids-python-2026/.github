@@ -34,7 +34,21 @@ A student group project: consolidate emergency room data, then study patient vol
 
 Deliberately **messy** datasets to practise loading, cleaning and merging with pandas.
 
-👥 [Browse all group projects](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Agroup-project) · 📘 [Browse the instructor's reference repositories](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Areference)
+📘 [Browse the instructor's reference repositories](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Areference)
+
+## 👥 Group projects
+
+Each team automates the consolidation and analysis of emergency room data for MetroCare Community Hospital.
+
+| Group | Students | Project |
+|:---:|---|---|
+| **1** | Bartouilh de Taillac · Kiritharan · Mouchlidi | [group1_metrocare](https://github.com/emlyon-hids-python-2026/group1_metrocare) |
+| **2** | Alarcon · Felefle · Maire | [Group2_Project](https://github.com/emlyon-hids-python-2026/Group2_Project) |
+| **3** | El Khoury · Hammouche · Kant | [group3_metrocare_analysis](https://github.com/emlyon-hids-python-2026/group3_metrocare_analysis) |
+| **5** | Nguyen · Wu · Zhu | [group5_project_metrocare](https://github.com/emlyon-hids-python-2026/group5_project_metrocare) |
+| **6** | Belo · Castillo Sanchez · Masdal | [Project_Group_06](https://github.com/emlyon-hids-python-2026/Project_Group_06) |
+
+[Browse all group projects](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Agroup-project)
 
 ## 🧭 Learning path
 
