@@ -1,0 +1,72 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/emlyon-hids-python-2026/.github/main/profile/banner.svg" alt="Python Programming, HIDS programme, emlyon business school, 2026-2027" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white" alt="uv">
+  <img src="https://img.shields.io/badge/Ruff-261230?logo=ruff&logoColor=D7FF64" alt="Ruff">
+</p>
+
+## 👋 Welcome
+
+This is the home of the **Python Programming** course of the HIDS programme at [emlyon business school](https://em-lyon.com).
+Students learn to turn messy, real-looking data into clean analyses, readable code and small web apps, with the tools used by data teams.
+
+## ⭐ Start here
+
+### 🩺 [VitaCheck: diabetes screening](https://github.com/emlyon-hids-python-2026/do_course06)
+
+You are a data analyst at a network of preventive health centres. Replace the manual Excel work with code, on **100,000 screened patients**.
+The same analysis is delivered in four versions, so you can see a project grow:
+
+**Notebook** → **Script with cells** → **Script with functions** → **Streamlit web app**
+
+### 🏥 [MetroCare: emergency room analysis](https://github.com/emlyon-hids-python-2026/group1_metrocare)
+
+A student group project: consolidate emergency room data, then study patient volumes, referrals, satisfaction and waiting times.
+
+### 🗂️ [Course datasets](https://github.com/emlyon-hids-python-2026/course_dataset)
+
+Deliberately **messy** datasets to practise loading, cleaning and merging with pandas.
+
+## 🧭 Learning path
+
+| Course | What you practise | Reference repository |
+|:---:|---|---|
+| **03** | Setting up VS Code and running your first notebooks | [do_course03](https://github.com/emlyon-hids-python-2026/do_course03) |
+| **04** | Ingesting, merging and analysing patient data with pandas | [course datasets](https://github.com/emlyon-hids-python-2026/course_dataset) |
+| **05** | Structuring a project with uv, Git and VS Code | [do_course05](https://github.com/emlyon-hids-python-2026/do_course05) |
+| **06** | Case study: from notebook to web app | [do_course06](https://github.com/emlyon-hids-python-2026/do_course06) |
+
+## 🚀 Get started
+
+You need [Git](https://git-scm.com/) and [uv](https://docs.astral.sh/uv/).
+
+```bash
+git clone https://github.com/emlyon-hids-python-2026/do_course05.git
+cd do_course05
+uv sync
+uv run scripts/demo.py
+```
+
+### Contributing (students)
+
+Work on a branch, then open a pull request. Do not push straight to `main`.
+
+```bash
+git switch -c my-feature
+git add .
+git commit -m "Describe your change"
+git push -u origin my-feature
+```
+
+---
+
+<p align="center">
+  <sub>Course taught by <b>Cao Tri DO</b> · emlyon business school · All case studies use course datasets for teaching purposes.</sub>
+</p>

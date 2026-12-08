@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Python Programming, HIDS programme, emlyon business school, 2026-2027">
+  <rect width="1280" height="360" rx="16" fill="#111111"/>
+  <g fill="#E2001A">
+    <rect x="1060" y="60" width="72" height="72"/>
+    <rect x="1132" y="132" width="72" height="72"/>
+    <rect x="988" y="204" width="72" height="72" opacity=".85"/>
+  </g>
+  <g fill="none" stroke="#D9D2C5" stroke-width="2" opacity=".45">
+    <rect x="988" y="60" width="72" height="72"/>
+    <rect x="1060" y="132" width="72" height="72"/>
+    <rect x="1132" y="204" width="72" height="72"/>
+  </g>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="72" y="92" font-size="22" letter-spacing="3" fill="#D9D2C5">EMLYON BUSINESS SCHOOL · HIDS · 2026–2027</text>
+    <text x="68" y="188" font-size="76" font-weight="700" fill="#FFFFFF">Python Programming</text>
+    <rect x="72" y="214" width="96" height="6" fill="#E2001A"/>
+    <text x="72" y="270" font-size="28" fill="#D9D2C5">From messy health data to working data apps</text>
+  </g>
+</svg>
