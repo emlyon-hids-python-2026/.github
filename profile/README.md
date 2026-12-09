@@ -47,7 +47,7 @@ Each team automates the consolidation and analysis of emergency room data for Me
 | Group | Students | Project |
 |:---:|---|---|
 | **1** | Bartouilh de Taillac · Kiritharan · Mouchlidi | [group1_metrocare](https://github.com/emlyon-hids-python-2026/group1_metrocare) |
-| **2** | Alarcon · Felefle · Maire | [Group2_Project](https://github.com/emlyon-hids-python-2026/Group2_Project) |
+| **2** | Alarcon · Felefle · Maire | [group2_project](https://github.com/emlyon-hids-python-2026/Group2_Project) |
 | **3** | El Khoury · Hammouche · Kant | [group3_metrocare_analysis](https://github.com/emlyon-hids-python-2026/group3_metrocare_analysis) |
 | **5** | Nguyen · Wu · Zhu | [group5_project_metrocare](https://github.com/emlyon-hids-python-2026/group5_project_metrocare) |
 | **6** | Belo · Castillo Sanchez · Masdal | [project_group_06](https://github.com/emlyon-hids-python-2026/Project_Group_06) |
