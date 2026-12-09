@@ -59,7 +59,7 @@ Each team automates the consolidation and analysis of emergency room data for Me
 | Course | What you practise | Reference repository | All repositories |
 |:---:|---|---|:---:|
 | **01 · 02** | Discovering Python in Google Colab: print, variables, lists, dictionaries, reading errors, functions, methods, loops, conditions, indexing and slicing | — | — |
-| **03** | Setting up VS Code and running your first notebooks | [do_course03](https://github.com/emlyon-hids-python-2026/do_course03) | [Browse](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Acourse-03) |
+| **03** | Setting up VS Code and discover modern Python tooling for Data | [do_course03](https://github.com/emlyon-hids-python-2026/do_course03) | [Browse](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Acourse-03) |
 | **04** | Ingesting, merging and analysing patient data with pandas | [do_course04](https://github.com/emlyon-hids-python-2026/do_course04) | [Browse](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Acourse-04) |
 | **05** | Structuring a project with uv, Git and VS Code | [do_course05](https://github.com/emlyon-hids-python-2026/do_course05) | [Browse](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Acourse-05) |
 | **06** | Case study: from notebook to web app | [do_course06](https://github.com/emlyon-hids-python-2026/do_course06) | [Browse](https://github.com/orgs/emlyon-hids-python-2026/repositories?q=topic%3Acourse-06) |
